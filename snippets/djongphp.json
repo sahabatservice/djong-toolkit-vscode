@@ -1,0 +1,16 @@
+{
+  "DjongPHP App": {
+    "prefix": "djong-app",
+    "body": [
+      "<?php",
+      "require_once __DIR__ . '/src/Autoload.php';",
+      "use DjongPHP\\Core\\{App, Context};",
+      "",
+      "\\$app = new App(name: '${1:My App}');",
+      "\\$app->useDefaults()->enableMcp();",
+      "\\$app->get('/', fn (Context \\$ctx) => \\$ctx->json(['ok' => true]));",
+      "\\$app->run();"
+    ],
+    "description": "Scaffold a DjongPHP application"
+  }
+}

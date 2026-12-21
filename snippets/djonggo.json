@@ -1,0 +1,18 @@
+{
+  "DjongGO App": {
+    "prefix": "djong-app",
+    "body": [
+      "package main",
+      "",
+      "import djonggo \"github.com/sahabatservice/DjongGO\"",
+      "",
+      "func main() {",
+      "\tapp := djonggo.New(\"${1:My App}\")",
+      "\tapp.UseDefaults().EnableMCP()",
+      "\tapp.Get(\"/\", func(c *djonggo.Context) { c.JSON(200, map[string]any{\"ok\": true}) })",
+      "\t_ = app.Listen(\"127.0.0.1\", 8080)",
+      "}"
+    ],
+    "description": "Scaffold a DjongGO application"
+  }
+}

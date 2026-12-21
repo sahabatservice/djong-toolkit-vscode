@@ -1,0 +1,16 @@
+{
+  "DjongRS App": {
+    "prefix": "djong-app",
+    "body": [
+      "use djongrs::{DjongApp, Response};",
+      "",
+      "fn main() -> std::io::Result<()> {",
+      "    let mut app = DjongApp::new(\"${1:My App}\");",
+      "    app.use_defaults();",
+      "    app.get(\"/\", |_| Response::json(200, r#\"{\"ok\":true}\"#));",
+      "    app.listen(\"127.0.0.1\", 8080)",
+      "}"
+    ],
+    "description": "Scaffold a DjongRS application"
+  }
+}

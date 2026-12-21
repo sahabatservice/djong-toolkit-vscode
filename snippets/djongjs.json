@@ -1,0 +1,17 @@
+{
+  "DjongJS App": {
+    "prefix": "djong-app",
+    "body": [
+      "import { createApp, s } from 'djongjs';",
+      "",
+      "const app = createApp({ name: '${1:My App}' });",
+      "app.useDefaults().enableMcp();",
+      "",
+      "app.get('/', (ctx) => ctx.json({ ok: true }));",
+      "app.action('${2:hello}', s.object({ name: s.string().min(1) }), (input) => ({ message: 'Hello ' + input.name }));",
+      "",
+      "app.listen(3000);"
+    ],
+    "description": "Scaffold a DjongJS application"
+  }
+}

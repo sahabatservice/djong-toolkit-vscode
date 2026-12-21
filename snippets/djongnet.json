@@ -1,0 +1,14 @@
+{
+  "DjongNET App": {
+    "prefix": "djong-app",
+    "body": [
+      "using DjongNET;",
+      "",
+      "var app = new DjongApp(\"${1:My App}\");",
+      "app.UseDefaults().EnableMcp();",
+      "app.Get(\"/\", ctx => ctx.Json(new { ok = true }));",
+      "await app.ListenAsync(5000);"
+    ],
+    "description": "Scaffold a DjongNET application"
+  }
+}

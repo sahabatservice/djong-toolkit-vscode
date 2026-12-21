@@ -1,0 +1,41 @@
+{
+  "name": "djong-toolkit",
+  "displayName": "Djong Toolkit (All 7 Languages)",
+  "description": "Unified VS Code extension for the Djong Ecosystem: .djong (DjongLang) syntax highlighting, snippets for DjongJS/DjongPY/DjongPHP/DjongNET/DjongGO/DjongRS, and quick generator commands.",
+  "version": "0.1.0",
+  "publisher": "sahabatservice",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sahabatservice/djong-toolkit-vscode"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Programming Languages", "Snippets", "Other"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "djong",
+        "aliases": ["DjongLang", "djong"],
+        "extensions": [".djong"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "djong",
+        "scopeName": "source.djong",
+        "path": "./syntaxes/djong.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      { "language": "javascript", "path": "./snippets/djongjs.json" },
+      { "language": "python", "path": "./snippets/djongpy.json" },
+      { "language": "php", "path": "./snippets/djongphp.json" },
+      { "language": "csharp", "path": "./snippets/djongnet.json" },
+      { "language": "go", "path": "./snippets/djonggo.json" },
+      { "language": "rust", "path": "./snippets/djongrs.json" }
+    ]
+  }
+}

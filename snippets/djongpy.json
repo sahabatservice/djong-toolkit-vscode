@@ -1,0 +1,19 @@
+{
+  "DjongPY App": {
+    "prefix": "djong-app",
+    "body": [
+      "from djongpy import create_app, s",
+      "",
+      "app = create_app(name='${1:My App}')",
+      "app.use_defaults().enable_mcp()",
+      "",
+      "@app.get('/')",
+      "def home(ctx):",
+      "    ctx.json({'ok': True})",
+      "",
+      "if __name__ == '__main__':",
+      "    app.listen(8000)"
+    ],
+    "description": "Scaffold a DjongPY application"
+  }
+}
