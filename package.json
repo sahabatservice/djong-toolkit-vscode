@@ -4,6 +4,7 @@
   "description": "Unified VS Code extension for the Djong Ecosystem: .djong (DjongLang) syntax highlighting, snippets for DjongJS/DjongPY/DjongPHP/DjongNET/DjongGO/DjongRS, and quick generator commands.",
   "version": "0.1.0",
   "publisher": "sahabatservice",
+  "icon": "icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
